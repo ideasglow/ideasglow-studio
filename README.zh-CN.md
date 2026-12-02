@@ -25,7 +25,7 @@
 
 - **Discord**：[discord.gg/wHpFg62zy](https://discord.gg/wHpFg62zy)
 - **Telegram**：[t.me/IdeasGlow](https://t.me/IdeasGlow)
-- **WhatsApp**：[加入 WhatsApp 群组](https://chat.whatsapp.com/INTUsjMFxW8EojKo6CNANd?mode=gi_t)
+- **WhatsApp**：[加入 WhatsApp 群组](https://chat.whatsapp.com/K56fZYlZaq1LmjCpfI8n3r)
 
 ---
 
