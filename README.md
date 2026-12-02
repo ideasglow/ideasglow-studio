@@ -10,6 +10,7 @@
 
 <p align="center">
   <a href="https://ideasglow.ai?utm_source=github&utm_medium=readme&utm_campaign=studio_oss"><strong>🚀 Try IdeasGlow Online</strong></a> ·
+  <a href="#ai-video-agent-skills-collection">⚡ AI Video Skills</a> ·
   <a href="#community">💬 Community</a> ·
   <a href="#quick-start">Quick Start</a> ·
   <a href="docs/architecture.md">Architecture & API</a> ·
@@ -38,6 +39,23 @@ Join the **IdeasGlow** creator and developer community to share workflows, reque
 - **Browser-Side Local Media Architecture** — Designed for client-side WebAssembly video assembly (FFmpeg), face-box detection (MediaPipe), and depth-map estimation (ONNX WASM).
 
 > **Note on this open-source preview:** This repository contains the standalone frontend workspace running on synthetic local sample data. Cloud AI video rendering, multi-model routing, team storage, and enterprise billing live on the hosted platform at **[ideasglow.ai](https://ideasglow.ai?utm_source=github&utm_medium=readme&utm_campaign=studio_oss)**.
+
+---
+
+## AI Video Agent Skills Collection
+
+This repository ships **6 ready-to-use `SKILL.md` agent skills** (compatible with Claude Code, Codex, Cursor, and Antigravity) plus a **[Curated Open-Source AI Video Skills Directory](docs/awesome-ai-video-skills.md)**:
+
+| Built-In Skill (`skills/`) | What It Solves |
+| :--- | :--- |
+| [`short-drama-script-to-storyboard`](skills/short-drama-script-to-storyboard/SKILL.md) | Script-to-storyboard breakdown with 0–3s hooks & 180° continuity rules |
+| [`cinematic-video-prompt-engineer`](skills/cinematic-video-prompt-engineer/SKILL.md) | 5-stage cinematography prompt builder for Seedance, Veo, Kling, Sora & Wan |
+| [`character-consistency-bible`](skills/character-consistency-bible/SKILL.md) | Character anchor tokens, wardrobe specs & 3-view turnaround prompts |
+| [`3d-previs-camera-director`](skills/3d-previs-camera-director/SKILL.md) | 3D camera blocking, lens selection (24–85mm) & motion path prompts |
+| [`ffmpeg-local-video-assembly`](skills/ffmpeg-local-video-assembly/SKILL.md) | Safe Probe → Normalize → Concat → Verify FFmpeg local post pipeline |
+| [`commercial-product-video-director`](skills/commercial-product-video-director/SKILL.md) | 30s enterprise product video pacing & hero macro shot templates |
+
+👉 Browse the full ecosystem map (including Remotion, FFmpeg, Seedance & Short Drama community skills): **[docs/awesome-ai-video-skills.md](docs/awesome-ai-video-skills.md)**
 
 ---
 

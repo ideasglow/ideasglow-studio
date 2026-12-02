@@ -10,6 +10,7 @@
 
 <p align="center">
   <a href="https://ideasglow.ai?utm_source=github&utm_medium=readme_zh&utm_campaign=studio_oss"><strong>🚀 在线体验 IdeasGlow 完整版</strong></a> ·
+  <a href="#ai-视频-agent-skill-合集">⚡ AI 视频 Skill 合集</a> ·
   <a href="#交流社区">💬 交流社区</a> ·
   <a href="#本地运行">本地运行</a> ·
   <a href="docs/architecture.md">架构与接口说明</a> ·
@@ -38,6 +39,23 @@
 - **浏览器端本地多媒体架构（Local Media Lab）**：面向浏览器 WASM 视频拼接（FFmpeg）、人脸框检测（MediaPipe）与深度图估计（ONNX WASM）的前端架构规范。
 
 > **关于本开源预览仓**：本仓库仅公开纯前端工作台与本地示例数据，无需登录或 API Key 即可运行体验界面。完整的云端视频生成模型、企业级算力调度、云端素材库与团队协作，请直接访问 **[ideasglow.ai](https://ideasglow.ai?utm_source=github&utm_medium=readme_zh&utm_campaign=studio_oss)**。
+
+---
+
+## AI 视频 Agent Skill 合集
+
+本仓库内置 **6 套可直接安装的 `SKILL.md` 智能体技能**（兼容 Claude Code / Codex / Cursor / Antigravity），并整理了 **[市面精选开源 AI 视频 Skill 生态导航](docs/awesome-ai-video-skills.md)**：
+
+| 内置技能（`skills/`） | 解决的核心痛点 |
+| :--- | :--- |
+| [`short-drama-script-to-storyboard`](skills/short-drama-script-to-storyboard/SKILL.md) | 剧本转 9:16 / 16:9 短剧分镜表（含黄金前 3 秒钩子与 180° 轴线规则） |
+| [`cinematic-video-prompt-engineer`](skills/cinematic-video-prompt-engineer/SKILL.md) | 5 段式电影级视频提示词工程（适配 Seedance / Veo / Kling / Sora / Wan） |
+| [`character-consistency-bible`](skills/character-consistency-bible/SKILL.md) | 角色一致性设定集（锁定脸部锚点、服装材质与三视图提示词，防换脸） |
+| [`3d-previs-camera-director`](skills/3d-previs-camera-director/SKILL.md) | 3D 预导演机位调度、焦段（24–85mm）与运镜轨迹提示词输出 |
+| [`ffmpeg-local-video-assembly`](skills/ffmpeg-local-video-assembly/SKILL.md) | FFmpeg 本地安全拼片、偶尺寸防错转码、音轨混音与预演序列帧导出 |
+| [`commercial-product-video-director`](skills/commercial-product-video-director/SKILL.md) | 企业级 30 秒商业产品视频节奏表与微距镜头分镜模板 |
+
+👉 查看完整开源 AI 视频 Skill 生态导航（含 Remotion、FFmpeg、Seedance、短剧工作流社区项目）：**[docs/awesome-ai-video-skills.md](docs/awesome-ai-video-skills.md)**
 
 ---
 
