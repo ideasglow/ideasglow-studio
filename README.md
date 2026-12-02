@@ -10,10 +10,21 @@
 
 <p align="center">
   <a href="https://ideasglow.ai?utm_source=github&utm_medium=readme&utm_campaign=studio_oss"><strong>🚀 Try IdeasGlow Online</strong></a> ·
+  <a href="#community">💬 Community</a> ·
   <a href="#quick-start">Quick Start</a> ·
   <a href="docs/architecture.md">Architecture & API</a> ·
   <a href="README.zh-CN.md">简体中文</a>
 </p>
+
+---
+
+## Community
+
+Join the **IdeasGlow** creator and developer community to share workflows, request features, and get updates:
+
+- **Discord**: [discord.gg/wHpFg62zy](https://discord.gg/wHpFg62zy)
+- **Telegram**: [t.me/IdeasGlow](https://t.me/IdeasGlow)
+- **WhatsApp**: [Join WhatsApp Group](https://chat.whatsapp.com/INTUsjMFxW8EojKo6CNANd?mode=gi_t)
 
 ---
 

@@ -10,10 +10,21 @@
 
 <p align="center">
   <a href="https://ideasglow.ai?utm_source=github&utm_medium=readme_zh&utm_campaign=studio_oss"><strong>🚀 在线体验 IdeasGlow 完整版</strong></a> ·
+  <a href="#交流社区">💬 交流社区</a> ·
   <a href="#本地运行">本地运行</a> ·
   <a href="docs/architecture.md">架构与接口说明</a> ·
   <a href="README.md">English</a>
 </p>
+
+---
+
+## 交流社区
+
+欢迎加入 **IdeasGlow** 创作者与开发者社群，交流 AI 视频与短剧工作流、反馈需求与获取最新动态：
+
+- **Discord**：[discord.gg/wHpFg62zy](https://discord.gg/wHpFg62zy)
+- **Telegram**：[t.me/IdeasGlow](https://t.me/IdeasGlow)
+- **WhatsApp**：[加入 WhatsApp 群组](https://chat.whatsapp.com/INTUsjMFxW8EojKo6CNANd?mode=gi_t)
 
 ---
 
