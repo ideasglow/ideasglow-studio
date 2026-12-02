@@ -25,7 +25,7 @@ Join the **IdeasGlow** creator and developer community to share workflows, reque
 
 - **Discord**: [discord.gg/wHpFg62zy](https://discord.gg/wHpFg62zy)
 - **Telegram**: [t.me/IdeasGlow](https://t.me/IdeasGlow)
-- **WhatsApp**: [Join WhatsApp Group](https://chat.whatsapp.com/K56fZYlZaq1LmjCpfI8n3r)
+- **WhatsApp**: [Join WhatsApp Group](https://chat.whatsapp.com/CjWJ4VeAWY869bslYKzHkr)
 
 ---
 
